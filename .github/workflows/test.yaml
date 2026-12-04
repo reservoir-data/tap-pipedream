@@ -23,12 +23,6 @@ jobs:
       pull-requests: read
     with:
       pre-commit: true
-      runtime-paths: |
-        tap_pipedream/**
-        tests/**
-        pyproject.toml
-        uv.lock
-        .github/workflows/**
     secrets:
       test-env: |
         TAP_PIPEDREAM_TOKEN=${{ secrets.TAP_PIPEDREAM_TOKEN }}
